@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/ConstraintML_v2
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: constraintml-frontier
+  Building wheel for constraintml-frontier (pyproject.toml): started
+  Building wheel for constraintml-frontier (pyproject.toml): finished with status 'done'
+  Created wheel for constraintml-frontier: filename=constraintml_frontier-0.3.0-py3-none-any.whl size=19965 sha256=256187c77775b8224797f85ae059e360c6024de7ba1131bc680c51a6eed47636
+  Stored in directory: /tmp/pip-ephem-wheel-cache-ncv1d2vi/wheels/67/83/20/c1dcf5016b2625613ff8df2c8ed626fa880a7154faa023bd72
+Successfully built constraintml-frontier

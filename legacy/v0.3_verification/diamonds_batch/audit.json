@@ -1,0 +1,37 @@
+{
+  "decision": "ACCEPT_BATCH",
+  "scope": "locked finite batch only; no future-population claim",
+  "epsilon": 0.01,
+  "alpha": 0.05,
+  "population_rows": 10788,
+  "sample_rows": 7811,
+  "strata": [
+    {
+      "stratum": "at_least_1_carat",
+      "N": 3811,
+      "n": 3811,
+      "harm": 63,
+      "benefit": 49,
+      "sample_delta": 0.0036735764891104696,
+      "gate_upper": 0.0036735764891104696,
+      "upper": 0.0036735764891104696,
+      "lower": 0.0036735764891104696
+    },
+    {
+      "stratum": "under_1_carat",
+      "N": 6977,
+      "n": 4000,
+      "harm": 4,
+      "benefit": 4,
+      "sample_delta": 0.0,
+      "gate_upper": 0.0014332807797047442,
+      "upper": 0.001719936935645693,
+      "lower": -0.001719936935645693
+    }
+  ],
+  "overall_simultaneous_interval": [
+    0.0001853911753800519,
+    0.002410085279940675
+  ],
+  "plan_sha256": "729367b7774b34d0b06bd34670878cef8f43ef3162001df228fe14ebc185fe3d"
+}

@@ -1,0 +1,13 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /tmp/cmlwheel/constraintml_frontier-0.3.0-py3-none-any.whl
+Installing collected packages: constraintml-frontier
+Successfully installed constraintml-frontier-0.3.0
+usage: __main__.py [-h] {benchmark,fit,predict,batch-plan,batch-audit} ...
+
+Command-line interface for reproducible resource audits.
+
+positional arguments:
+  {benchmark,fit,predict,batch-plan,batch-audit}
+
+options:
+  -h, --help            show this help message and exit

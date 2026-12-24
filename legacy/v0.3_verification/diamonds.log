@@ -1,0 +1,60 @@
+{
+  "audit": {
+    "decision": "ABSTAIN",
+    "reason": "Fixed holdout only; no population sampling claim.",
+    "observed_pass": true,
+    "epsilon": 0.01,
+    "alpha": 0.05,
+    "scope": "finite",
+    "method": "exact",
+    "groups": [
+      {
+        "group": "overall",
+        "n": 10788,
+        "delta": -0.0001853911753800519,
+        "harm": 49,
+        "benefit": 51,
+        "discordance": 100,
+        "gate_upper": null,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "group": "class:0",
+        "n": 7842,
+        "delta": -0.00102014792144861,
+        "harm": 23,
+        "benefit": 31,
+        "discordance": 54,
+        "gate_upper": null,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "group": "class:1",
+        "n": 2946,
+        "delta": 0.002036659877800407,
+        "harm": 26,
+        "benefit": 20,
+        "discordance": 46,
+        "gate_upper": null,
+        "lower": null,
+        "upper": null
+      }
+    ]
+  },
+  "ratios_reference_over_candidate": {
+    "n_train": 2.0,
+    "cells": 2.0,
+    "prospective_cost": 1.9999382067601805,
+    "fit_seconds": 1.4669675427398676,
+    "model_bytes": 1.001632013578353
+  },
+  "ratios_same_configuration_over_candidate": {
+    "n_train": 2.0,
+    "cells": 2.0,
+    "prospective_cost": 1.9999382067601805,
+    "fit_seconds": 1.4669675427398676,
+    "model_bytes": 1.001632013578353
+  }
+}

@@ -1,0 +1,79 @@
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+{
+  "audit": {
+    "decision": "ABSTAIN",
+    "reason": "Fixed holdout only; no population sampling claim.",
+    "observed_pass": true,
+    "epsilon": 0.01,
+    "alpha": 0.05,
+    "scope": "finite",
+    "method": "exact",
+    "groups": [
+      {
+        "group": "overall",
+        "n": 10788,
+        "delta": 0.0004634779384501298,
+        "harm": 66,
+        "benefit": 61,
+        "discordance": 127,
+        "gate_upper": null,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "group": "class:0",
+        "n": 7842,
+        "delta": 0.00038255547054322876,
+        "harm": 35,
+        "benefit": 32,
+        "discordance": 67,
+        "gate_upper": null,
+        "lower": null,
+        "upper": null
+      },
+      {
+        "group": "class:1",
+        "n": 2946,
+        "delta": 0.0006788866259334691,
+        "harm": 31,
+        "benefit": 29,
+        "discordance": 60,
+        "gate_upper": null,
+        "lower": null,
+        "upper": null
+      }
+    ],
+    "fixed_holdout_status": "PASS"
+  },
+  "ratios_reference_over_candidate": {
+    "n_train": 2.0,
+    "cells": 4.5,
+    "prospective_cost": 2.9999073101402707,
+    "fit_seconds": 1.559303620981789,
+    "model_bytes": 0.8915054984530169
+  },
+  "ratios_same_configuration_over_candidate": {
+    "n_train": 2.0,
+    "cells": 4.5,
+    "prospective_cost": 2.9999073101402707,
+    "fit_seconds": 2.1812329610404917,
+    "model_bytes": 0.9977751254388912
+  }
+}
