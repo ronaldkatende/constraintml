@@ -4,7 +4,7 @@ For any loss that depends on the prediction and the label, a unit on which the
 two models output the same class has paired difference exactly zero. So
     risk(candidate) - risk(reference) = (1/N) * sum_{i in A} d_i,
 where A = {i : candidate_i != reference_i} is known before any label is bought.
-The identity is elementary and is used by prior work (see docs/PRIOR_ART.md).
+The identity is elementary and is used by prior work (see docs/RELATED_WORK.md).
 Here it is combined with exact sampling without replacement from A, and with a
 ladder of cascades that shares one labelling order.
 """

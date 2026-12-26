@@ -1,0 +1,1577 @@
+{
+ "adult_1": {
+  "plan": [
+   {
+    "tau": 0.8959049149491054,
+    "validation_defer_rate": 0.5124385749385749,
+    "validation_delta": 0.0024570024570024496,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8518788220572325,
+    "validation_defer_rate": 0.44256756756756754,
+    "validation_delta": 0.004914004914004899,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.8118622025979246,
+    "validation_defer_rate": 0.3849815724815725,
+    "validation_delta": 0.007371007371007349,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 0,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 52,
+       "disagreement_rate": 0.00399232245681382,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 84,
+       "disagreement_rate": 0.006449136276391555,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 114,
+       "disagreement_rate": 0.008752399232245682,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "adult_2": {
+  "plan": [
+   {
+    "tau": 0.9198262821131156,
+    "validation_defer_rate": 0.5549754299754299,
+    "validation_delta": 0.0024570024570024773,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8715988154004995,
+    "validation_defer_rate": 0.4775798525798526,
+    "validation_delta": 0.004914004914004927,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.8225224795915439,
+    "validation_defer_rate": 0.4046375921375921,
+    "validation_delta": 0.007217444717444732,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 0,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 53,
+       "disagreement_rate": 0.004069097888675624,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 83,
+       "disagreement_rate": 0.0063723608445297505,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 129,
+       "disagreement_rate": 0.009904030710172745,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "adult_3": {
+  "plan": [
+   {
+    "tau": 0.9285270312139634,
+    "validation_defer_rate": 0.5500614250614251,
+    "validation_delta": 0.0024570024570024773,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8685326810131333,
+    "validation_defer_rate": 0.46253071253071254,
+    "validation_delta": 0.004914004914004927,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.8283044636846604,
+    "validation_defer_rate": 0.3975737100737101,
+    "validation_delta": 0.0073710073710073765,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 0,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 37,
+       "disagreement_rate": 0.0028406909788867563,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 74,
+       "disagreement_rate": 0.0056813819577735125,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 105,
+       "disagreement_rate": 0.008061420345489444,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "adult_4": {
+  "plan": [
+   {
+    "tau": 0.9086210946667037,
+    "validation_defer_rate": 0.5099815724815725,
+    "validation_delta": 0.0024570024570024496,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.835068818231281,
+    "validation_defer_rate": 0.4075552825552825,
+    "validation_delta": 0.004914004914004927,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.803161132161652,
+    "validation_defer_rate": 0.35995085995085996,
+    "validation_delta": 0.0073710073710073765,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 0,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 56,
+       "disagreement_rate": 0.004299424184261037,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 96,
+       "disagreement_rate": 0.007370441458733205,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 112,
+       "disagreement_rate": 0.008598848368522073,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "adult_5": {
+  "plan": [
+   {
+    "tau": 0.9324563338723122,
+    "validation_defer_rate": 0.582463144963145,
+    "validation_delta": 0.0024570024570024496,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8869124884141153,
+    "validation_defer_rate": 0.4975429975429976,
+    "validation_delta": 0.004914004914004927,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.8129303018066314,
+    "validation_defer_rate": 0.39004914004914004,
+    "validation_delta": 0.0073710073710073765,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 0,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 27,
+       "disagreement_rate": 0.002072936660268714,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 48,
+       "disagreement_rate": 0.0036852207293666026,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 13025,
+       "pool": 97,
+       "disagreement_rate": 0.00744721689059501,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "flights_1": {
+  "plan": [
+   {
+    "tau": 0.8482151026825477,
+    "validation_defer_rate": 0.595006112029913,
+    "validation_delta": 0.0024807650823326366,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8072871769752319,
+    "validation_defer_rate": 0.4374955058603581,
+    "validation_delta": 0.004979506723232885,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.7722484226795024,
+    "validation_defer_rate": 0.3449881354713453,
+    "validation_delta": 0.00744229524699791,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 1,
+   "labels_bought": 2276,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 39,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.023788375660150636,
+       "units": 53991,
+       "pool": 820,
+       "disagreement_rate": 0.01518771647126373,
+       "labels_used": 39,
+       "new_labels": 39,
+       "harm": 24,
+       "benefit": 15,
+       "sample_delta_on_pool": 0.23076923076923078,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 1423,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.049448239053426,
+       "units": 53991,
+       "pool": 1598,
+       "disagreement_rate": 0.02959752551351151,
+       "labels_used": 1423,
+       "new_labels": 1384,
+       "harm": 928,
+       "benefit": 495,
+       "sample_delta_on_pool": 0.30428671820098385,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": false,
+     "labels_total": 2276,
+     "groups": {
+      "all": {
+       "accepted": false,
+       "p_value": 1.0,
+       "units": 53991,
+       "pool": 2276,
+       "disagreement_rate": 0.04215517401048323,
+       "labels_used": 2276,
+       "new_labels": 853,
+       "harm": 1503,
+       "benefit": 773,
+       "sample_delta_on_pool": 0.32073813708260107,
+       "exhausted": true,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "flights_2": {
+  "plan": [
+   {
+    "tau": 0.9011898370834721,
+    "validation_defer_rate": 0.8374919105486446,
+    "validation_delta": 0.002462788523764997,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.867360315103511,
+    "validation_defer_rate": 0.6899942475012584,
+    "validation_delta": 0.004979506723232885,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.8165169572437616,
+    "validation_defer_rate": 0.47749334867332993,
+    "validation_delta": 0.00742431868843027,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 344,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 53991,
+       "pool": 208,
+       "disagreement_rate": 0.0038524939341742143,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 53991,
+       "pool": 524,
+       "disagreement_rate": 0.009705321257246578,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 344,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.04855260449666053,
+       "units": 53991,
+       "pool": 1394,
+       "disagreement_rate": 0.02581911800114834,
+       "labels_used": 344,
+       "new_labels": 344,
+       "harm": 214,
+       "benefit": 130,
+       "sample_delta_on_pool": 0.2441860465116279,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "flights_3": {
+  "plan": [
+   {
+    "tau": 0.8855248726830632,
+    "validation_defer_rate": 0.7574962249227009,
+    "validation_delta": 0.0024268354066297737,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8638156920554094,
+    "validation_defer_rate": 0.6574746530524196,
+    "validation_delta": 0.00490760048896241,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.8326974208571056,
+    "validation_defer_rate": 0.5324836413317035,
+    "validation_delta": 0.0074962249227008,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 1507,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 53991,
+       "pool": 463,
+       "disagreement_rate": 0.008575503324628178,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 90,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.043403332359744716,
+       "units": 53991,
+       "pool": 872,
+       "disagreement_rate": 0.016150839954807282,
+       "labels_used": 90,
+       "new_labels": 90,
+       "harm": 61,
+       "benefit": 29,
+       "sample_delta_on_pool": 0.35555555555555557,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 1507,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.044385775654006865,
+       "units": 53991,
+       "pool": 1617,
+       "disagreement_rate": 0.029949436017113962,
+       "labels_used": 1507,
+       "new_labels": 1417,
+       "harm": 982,
+       "benefit": 525,
+       "sample_delta_on_pool": 0.3032514930325149,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "flights_4": {
+  "plan": [
+   {
+    "tau": 0.8720261027667735,
+    "validation_defer_rate": 0.7075034155461278,
+    "validation_delta": 0.0023908822894944948,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8305938248222141,
+    "validation_defer_rate": 0.5374991011720716,
+    "validation_delta": 0.004979506723232885,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.7919560029976913,
+    "validation_defer_rate": 0.4024591932120515,
+    "validation_delta": 0.00742431868843027,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 1,
+   "labels_bought": 1924,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 53991,
+       "pool": 422,
+       "disagreement_rate": 0.007816117501064992,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 264,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.04617181351074145,
+       "units": 53991,
+       "pool": 1134,
+       "disagreement_rate": 0.021003500583430573,
+       "labels_used": 264,
+       "new_labels": 264,
+       "harm": 174,
+       "benefit": 90,
+       "sample_delta_on_pool": 0.3181818181818182,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": false,
+     "labels_total": 1924,
+     "groups": {
+      "all": {
+       "accepted": false,
+       "p_value": 1.0,
+       "units": 53991,
+       "pool": 1924,
+       "disagreement_rate": 0.03563556889111148,
+       "labels_used": 1924,
+       "new_labels": 1660,
+       "harm": 1259,
+       "benefit": 665,
+       "sample_delta_on_pool": 0.3087318087318087,
+       "exhausted": true,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "flights_5": {
+  "plan": [
+   {
+    "tau": 0.8676125592058954,
+    "validation_defer_rate": 0.6924929891421586,
+    "validation_delta": 0.0024088588480621342,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8336058417417864,
+    "validation_defer_rate": 0.5474940677356727,
+    "validation_delta": 0.004979506723232913,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.7927181223145149,
+    "validation_defer_rate": 0.4075106061695549,
+    "validation_delta": 0.007424318688430298,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 1,
+   "labels_bought": 2200,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 4,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.02575830383312833,
+       "units": 53991,
+       "pool": 571,
+       "disagreement_rate": 0.010575836713526328,
+       "labels_used": 4,
+       "new_labels": 4,
+       "harm": 2,
+       "benefit": 2,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 404,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.04807145347121588,
+       "units": 53991,
+       "pool": 1250,
+       "disagreement_rate": 0.023152006815950806,
+       "labels_used": 404,
+       "new_labels": 400,
+       "harm": 264,
+       "benefit": 140,
+       "sample_delta_on_pool": 0.3069306930693069,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": false,
+     "labels_total": 2200,
+     "groups": {
+      "all": {
+       "accepted": false,
+       "p_value": 0.4493343035973028,
+       "units": 53991,
+       "pool": 2200,
+       "disagreement_rate": 0.04074753199607342,
+       "labels_used": 2200,
+       "new_labels": 1796,
+       "harm": 1453,
+       "benefit": 747,
+       "sample_delta_on_pool": 0.3209090909090909,
+       "exhausted": true,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "diamonds_1": {
+  "plan": [
+   {
+    "tau": 0.8454117262214739,
+    "validation_defer_rate": 0.18752317389692252,
+    "validation_delta": 0.0024100852799406776,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.7567370241436566,
+    "validation_defer_rate": 0.15498702261772335,
+    "validation_delta": 0.004263997033741196,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.713092135219557,
+    "validation_defer_rate": 0.1400630329996292,
+    "validation_delta": 0.007322951427512051,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 187,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 114,
+       "disagreement_rate": 0.0052836484983314795,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 3,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.03810752785906134,
+       "units": 21576,
+       "pool": 241,
+       "disagreement_rate": 0.011169818316648128,
+       "labels_used": 3,
+       "new_labels": 3,
+       "harm": 1,
+       "benefit": 2,
+       "sample_delta_on_pool": -0.3333333333333333,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 187,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.04104644190986585,
+       "units": 21576,
+       "pool": 325,
+       "disagreement_rate": 0.015063032999629218,
+       "labels_used": 187,
+       "new_labels": 184,
+       "harm": 144,
+       "benefit": 43,
+       "sample_delta_on_pool": 0.5401069518716578,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "diamonds_2": {
+  "plan": [
+   {
+    "tau": 0.8446027791971833,
+    "validation_defer_rate": 0.19252873563218387,
+    "validation_delta": 0.0023173896922506487,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.7822871634103042,
+    "validation_defer_rate": 0.16991101223581762,
+    "validation_delta": 0.004912866147571377,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.7422086843099789,
+    "validation_defer_rate": 0.15748980348535413,
+    "validation_delta": 0.006766777901371899,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 2,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 124,
+       "disagreement_rate": 0.005747126436781609,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 188,
+       "disagreement_rate": 0.008713385242862439,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 2,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.02761657269659047,
+       "units": 21576,
+       "pool": 258,
+       "disagreement_rate": 0.011957730812013349,
+       "labels_used": 2,
+       "new_labels": 2,
+       "harm": 0,
+       "benefit": 2,
+       "sample_delta_on_pool": -1.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "diamonds_3": {
+  "plan": [
+   {
+    "tau": 0.8447759911777531,
+    "validation_defer_rate": 0.18502039302929185,
+    "validation_delta": 0.0022246941045606233,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.7876813175241125,
+    "validation_defer_rate": 0.16499814608824614,
+    "validation_delta": 0.004912866147571377,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.7454885365150304,
+    "validation_defer_rate": 0.150074156470152,
+    "validation_delta": 0.00741564701520208,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 2,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 122,
+       "disagreement_rate": 0.005654430849091583,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 191,
+       "disagreement_rate": 0.008852428624397479,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 2,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.031919541492813674,
+       "units": 21576,
+       "pool": 262,
+       "disagreement_rate": 0.0121431219873934,
+       "labels_used": 2,
+       "new_labels": 2,
+       "harm": 0,
+       "benefit": 2,
+       "sample_delta_on_pool": -1.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "diamonds_4": {
+  "plan": [
+   {
+    "tau": 0.8631828345343037,
+    "validation_defer_rate": 0.19503151649981465,
+    "validation_delta": 0.0023173896922506487,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.7679039674435986,
+    "validation_defer_rate": 0.15748980348535413,
+    "validation_delta": 0.004912866147571374,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.73648103685116,
+    "validation_defer_rate": 0.14757137560252132,
+    "validation_delta": 0.006952169076751946,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 49,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 78,
+       "disagreement_rate": 0.003615127919911012,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 205,
+       "disagreement_rate": 0.00950129773822766,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 49,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.02629312949797722,
+       "units": 21576,
+       "pool": 261,
+       "disagreement_rate": 0.012096774193548387,
+       "labels_used": 49,
+       "new_labels": 49,
+       "harm": 38,
+       "benefit": 11,
+       "sample_delta_on_pool": 0.5510204081632653,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ },
+ "diamonds_5": {
+  "plan": [
+   {
+    "tau": 0.8673277886069347,
+    "validation_defer_rate": 0.19753429736744532,
+    "validation_delta": 0.0022246941045606233,
+    "margin": 0.25
+   },
+   {
+    "tau": 0.8085773961714763,
+    "validation_defer_rate": 0.1700037078235076,
+    "validation_delta": 0.004912866147571374,
+    "margin": 0.5
+   },
+   {
+    "tau": 0.7543564640849634,
+    "validation_defer_rate": 0.15257693733778277,
+    "validation_delta": 0.00667408231368187,
+    "margin": 0.75
+   }
+  ],
+  "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
+   "certified_rung": 2,
+   "labels_bought": 23,
+   "rungs": [
+    {
+     "rung": 0,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 93,
+       "disagreement_rate": 0.004310344827586207,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 1,
+     "accepted": true,
+     "labels_total": 0,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.0,
+       "units": 21576,
+       "pool": 161,
+       "disagreement_rate": 0.007461994809047089,
+       "labels_used": 0,
+       "new_labels": 0,
+       "harm": 0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    },
+    {
+     "rung": 2,
+     "accepted": true,
+     "labels_total": 23,
+     "groups": {
+      "all": {
+       "accepted": true,
+       "p_value": 0.03836140231237378,
+       "units": 21576,
+       "pool": 238,
+       "disagreement_rate": 0.011030774935113088,
+       "labels_used": 23,
+       "new_labels": 23,
+       "harm": 18,
+       "benefit": 5,
+       "sample_delta_on_pool": 0.5652173913043478,
+       "exhausted": false,
+       "needs": [],
+       "epsilon": 0.01,
+       "alpha": 0.05,
+       "method": "sequential"
+      }
+     }
+    }
+   ],
+   "epsilon": 0.01,
+   "alpha": 0.05,
+   "scope": "this locked batch and the declared strata; randomness is the labelling order"
+  }
+ }
+}

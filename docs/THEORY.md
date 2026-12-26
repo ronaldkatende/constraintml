@@ -12,7 +12,7 @@ random permutation sigma drawn at lock time. No i.i.d. assumption is used.
 Let A = {i : c_i != r_i}. Then d_i = 0 outside A, so N Delta = sum_{i in A} d_i.
 A is computable without labels. If |A| < eps N then Delta < eps with certainty.
 *Proof.* Equal outputs give equal loss for any y; |d_i| <= 1. ∎
-This identity underlies earlier audit work (PRIOR_ART.md) and is not claimed as new.
+This identity underlies earlier audit work (RELATED_WORK.md) and is not claimed as new.
 
 ## Theorem 1 (exact fixed-sample test, binary labels)
 Let K = |A| and H = #{i in A : d_i = +1}. Then d_i = -1 on the rest of A, so

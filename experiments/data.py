@@ -46,10 +46,12 @@ def adult(seed):
 
 def flights(seed):
     """NYC 2013 departures (nycflights13). Chronological split; is a weather feed needed?"""
-    import nycflights13 as n
-    w = n.weather.drop_duplicates(['origin', 'time_hour'])
+    from importlib.metadata import distribution
+    root = distribution('nycflights13').locate_file('nycflights13/data')
+    flights_df = pd.read_csv(root / 'flights.csv.zip')
+    w = pd.read_csv(root / 'weather.csv').drop_duplicates(['origin', 'time_hour'])
     feed = ['temp', 'dewp', 'humid', 'wind_dir', 'wind_speed', 'precip', 'pressure', 'visib']
-    d = n.flights.merge(w[['origin', 'time_hour'] + feed], on=['origin', 'time_hour'], how='left')
+    d = flights_df.merge(w[['origin', 'time_hour'] + feed], on=['origin', 'time_hour'], how='left')
     d = d.dropna(subset=['arr_delay']).sort_values(['month', 'day', 'sched_dep_time'], kind='stable')
     y = (d.arr_delay >= 15).to_numpy(int)
     cheap = ['month', 'day', 'sched_dep_time', 'sched_arr_time', 'carrier', 'origin', 'dest', 'distance']

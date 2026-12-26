@@ -6,6 +6,16 @@ A cascade uses inexpensive features and buys the rest only when unsure. It is th
 certified on a locked batch by labelling only records where it disagrees with the
 full model, with finite-sample error control and no i.i.d. assumption.
 
+## [Real-data validation](validation/README.md)
+
+The airport audit kept the error increase below one percentage point at all three airports across five runs. The overall audit alone missed local increases in three runs.
+
+From the repository root, run the tests and real-data experiments with one command.
+
+    python -m pip install -e ".[test,experiments]" && python validate.py
+
+Each run writes a separate rerun folder. To check the saved tables without refitting, run python validate.py --check. The main benchmark results follow below.
+
 ## Results (public data, 5 seeds, margin 1 percentage point, alpha 0.05)
 | Data | Overall-only: saving / worst minority-class change | Per-class protected: saving |
 |---|---|---|
@@ -16,7 +26,7 @@ full model, with finite-sample error control and no i.i.d. assumption.
 Read the first column as a warning: meeting an overall-error contract can still
 damage a minority class. Costs are illustrative units. Seeds share data. The
 per-class route needed about 2,150 labels per run; at high label cost that can
-outweigh the savings. Full tables: `results/`, `paper/main.pdf`.
+outweigh the savings. Full tables: `results/`.
 
 ## Install and check
     python -m pip install -e ".[test]"
@@ -26,7 +36,6 @@ outweigh the savings. Full tables: `results/`, `paper/main.pdf`.
     python -m pip install -e ".[experiments]"
     python experiments/run_v1.py          # downloads Adult and diamonds; flights ships with nycflights13
     python experiments/class_check.py
-    python paper/make_tables.py
 
 ## Use on your own predictions
     constraintml-frontier lock --predictions preds.csv --unit-id id --reference ref --candidates cheap --out lock
@@ -34,12 +43,11 @@ outweigh the savings. Full tables: `results/`, `paper/main.pdf`.
     constraintml-frontier certify --lock lock --labels labels.csv --target truth
 
 Read `docs/VALIDATION_PROTOCOL.md` first. Proofs: `docs/THEORY.md`.
-What is and is not new: `docs/PRIOR_ART.md`.
+Related work: `docs/RELATED_WORK.md`.
 
 ## What is in the package
 `certify.py` tests · `disagreement.py` audits and ladders · `cascade.py` threshold
 planning · `workflow.py` lock/certify · the v0.3 search engine, audits and batch
 tools remain (`fit`, `benchmark`, `batch-plan`, `batch-audit`).
-Earlier verification logs are under `legacy/` (model binaries removed).
 
 Research software. Not approved for medical, safety-critical or regulated use.

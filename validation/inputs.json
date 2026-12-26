@@ -1,0 +1,18 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.1.2",
+    "scipy": "1.17.0",
+    "nycflights13": "0.0.3",
+    "pytest": "9.2.0",
+    "scikit-learn": "1.8.0"
+  },
+  "sha256": {
+    "weather.csv": "5d1ea2548a3941eac0b4a9ca70805daa9fa49bbb711a0c7557b2bba0bd7c3f64",
+    "flights.csv.zip": "b6b5560eeae070d89916f5d6b7019179c07d97cef3a61db0887ca9cf78a7ad5d",
+    "adult.data": "df25a4e32ed6f1bd4b3910d21a7bd661a09061eced7cb45555a519d9667cc87b",
+    "diamonds.csv": "9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4"
+  }
+}

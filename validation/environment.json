@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "epsilon": 0.01,
+  "alpha": 0.05,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seconds": 58.55630683898926
+}
