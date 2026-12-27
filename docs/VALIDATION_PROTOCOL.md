@@ -30,3 +30,15 @@ To check calibration on your data, repeat experiments/run_v1.calibration.
 ## Claims you must not make
 No claim about future data, other sites, or unlisted subgroups. No claim of saved
 money without real acquisition and labelling costs.
+
+## C. Full predictions are costly
+
+Use audit_lazy_ladder from constraintml_frontier.lazy. Pass cheap predictions,
+confidence, a fixed sequence of thresholds, read_reference(indices), a LabelStore
+and the locked random order. The reference callback must return a deterministic
+prediction per requested index, acquiring the necessary extra features on demand.
+The returned predictions include final deferrals. total_reference_count includes
+audit and final deferral acquisitions. Every queried label is counted. The
+certificate applies to the locked batch only. Use the ledger to calculate the
+actual marginal cost; do not count full-reference acquisition as zero if it occurs.
+See experiments/lazy_study.py for the real-data replay.

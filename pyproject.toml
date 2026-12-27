@@ -3,7 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "constraintml-frontier"
-version = "1.0.0"
+version = "1.1.0"
+license = {text = "MIT"}
+authors = [{name = "Ronald Katende"}]
 description = "Certified cost-saving cascades with few labels"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "pandas>=2,<4", "scikit-learn>=1.5,<2", "joblib>=1.3", "psutil>=5.9", "threadpoolctl>=3"]

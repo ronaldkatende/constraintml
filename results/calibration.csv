@@ -1,4 +1,4 @@
 dataset,true_delta,pool,sample,reps_exact,reps_sequential,false_accept_exact,false_accept_sequential,false_accept_naive,false_accept_naive_with_peeking
 adult,0.00798464491362764,114,57,2000,400,0.0255,0.005,0.5085,0.5085
 flights,0.01352077198051527,2276,1138,2000,400,0.049,0.04,0.509,0.9465
-diamonds,0.009686688913607713,337,168,2000,400,0.033,0.0075,0.551,0.85
+diamonds,0.008574341861327401,325,162,2000,400,0.038,0.0275,0.5495,0.844

@@ -13,7 +13,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 CML = (ROOT / 'src/constraintml_frontier').is_dir()
-SCRIPTS = ['run_v1', 'class_check', 'airport_check'] if CML else ['run_climate', 'weather']
+SCRIPTS = ['run_v1', 'class_check', 'airport_check', 'field_study', 'lazy_study', 'sequential_transfer', 'null_stress'] if CML else ['run_climate', 'weather', 'spline_study', 'null_stress']
 
 
 def manifest(cache):
@@ -41,10 +41,25 @@ def check(folder):
         print(a.groupby('dataset')[['feature_cost_saving','true_delta','labels_bought']].mean())
         print(b.groupby(['dataset','mode']).certified.sum())
         print(c.groupby('mode').delta.max())
+        drift = read('drift_comparison', 10, ['seed','method'])
+        transfer = read('sequential_transfer',5,['seed'])
+        for field in ('matched','test','val'):
+            denom = transfer.val_n if field=='val' else transfer.test_n
+            if ((transfer[field+'_excess']/denom-transfer[field+'_delta']).abs()>1e-12).any():
+                raise ValueError('Incorrect sequential transfer delta')
+        print('Transferred and direct violations:',transfer.test_exceeds.sum(),(transfer.matched_delta>=.01).sum())
+        groups = pd.read_csv(folder/'adult_groups.csv')
+        lazy = pd.read_csv(folder/'lazy_study.csv')
+        assert len(lazy)==15 and not lazy.duplicated(['dataset','seed']).any()
+        print(drift.groupby('method').exceeds.sum())
+        print(lazy.groupby('dataset')[['total_references','labels','saved_feature_units']].mean())
         bad = ((a.certified_rung >= 0) & (a.true_delta >= .01)).sum()
+        bad += (transfer.matched_delta>=.01).sum() + (transfer.val_delta>=.01).sum()
         bad += (b.certified & (b['mode']=='guarded') &
                 (b[['true_delta','true_delta_class0','true_delta_class1']].max(axis=1)>=.01)).sum()
         bad += ((c.batch_rung>=0) & (c['mode']=='by_origin') & (c.delta>=.01)).sum()
+        bad += ((lazy.rung>=0) & (lazy.delta>=.01)).sum()
+        bad += ((groups.rung>=0) & (groups['mode']==groups['dimension']) & (groups.delta>=.01)).sum()
     else:
         a = read('climate_decisions', 576, ['month','candidate'])
         b = read('climate_mosaic', 144, ['month'])

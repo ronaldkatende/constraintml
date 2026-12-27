@@ -21,6 +21,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
    "labels_bought": 0,
    "rungs": [
@@ -41,6 +43,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -64,6 +67,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -87,6 +91,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -121,6 +126,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
    "labels_bought": 0,
    "rungs": [
@@ -141,6 +148,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -164,6 +172,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -187,6 +196,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -221,6 +231,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
    "labels_bought": 0,
    "rungs": [
@@ -241,6 +253,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -264,6 +277,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -287,6 +301,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -321,6 +336,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
    "labels_bought": 0,
    "rungs": [
@@ -341,6 +358,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -364,6 +382,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -387,6 +406,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -421,6 +441,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
    "labels_bought": 0,
    "rungs": [
@@ -441,6 +463,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -464,6 +487,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -487,6 +511,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -521,6 +546,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 1,
    "labels_bought": 2276,
    "rungs": [
@@ -541,6 +568,7 @@
        "benefit": 15,
        "sample_delta_on_pool": 0.23076923076923078,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -564,6 +592,7 @@
        "benefit": 495,
        "sample_delta_on_pool": 0.30428671820098385,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -587,6 +616,7 @@
        "benefit": 773,
        "sample_delta_on_pool": 0.32073813708260107,
        "exhausted": true,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -621,6 +651,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
    "labels_bought": 344,
    "rungs": [
@@ -641,6 +673,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -664,6 +697,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -687,6 +721,7 @@
        "benefit": 130,
        "sample_delta_on_pool": 0.2441860465116279,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -702,27 +737,29 @@
  "flights_3": {
   "plan": [
    {
-    "tau": 0.8849635652100385,
-    "validation_defer_rate": 0.7549974832818005,
-    "validation_delta": 0.002498741640900276,
+    "tau": 0.8855248726830632,
+    "validation_defer_rate": 0.7574962249227009,
+    "validation_delta": 0.0024268354066297737,
     "margin": 0.25
    },
    {
     "tau": 0.8638156920554094,
     "validation_defer_rate": 0.6574746530524196,
-    "validation_delta": 0.004925577047530022,
+    "validation_delta": 0.00490760048896241,
     "margin": 0.5
    },
    {
-    "tau": 0.8360825059292292,
-    "validation_defer_rate": 0.5449593729776372,
+    "tau": 0.8326974208571056,
+    "validation_defer_rate": 0.5324836413317035,
     "validation_delta": 0.0074962249227008,
     "margin": 0.75
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
-   "labels_bought": 1114,
+   "labels_bought": 1507,
    "rungs": [
     {
      "rung": 0,
@@ -733,14 +770,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 53991,
-       "pool": 382,
-       "disagreement_rate": 0.007075253282954566,
+       "pool": 463,
+       "disagreement_rate": 0.008575503324628178,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -750,20 +788,21 @@
     {
      "rung": 1,
      "accepted": true,
-     "labels_total": 40,
+     "labels_total": 90,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.02786757268286026,
+       "p_value": 0.043403332359744716,
        "units": 53991,
-       "pool": 736,
-       "disagreement_rate": 0.013631901613231835,
-       "labels_used": 40,
-       "new_labels": 40,
-       "harm": 27,
-       "benefit": 13,
-       "sample_delta_on_pool": 0.35,
+       "pool": 872,
+       "disagreement_rate": 0.016150839954807282,
+       "labels_used": 90,
+       "new_labels": 90,
+       "harm": 61,
+       "benefit": 29,
+       "sample_delta_on_pool": 0.35555555555555557,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -773,20 +812,21 @@
     {
      "rung": 2,
      "accepted": true,
-     "labels_total": 1114,
+     "labels_total": 1507,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.049551027395823795,
+       "p_value": 0.044385775654006865,
        "units": 53991,
-       "pool": 1319,
-       "disagreement_rate": 0.02442999759219129,
-       "labels_used": 1114,
-       "new_labels": 1074,
-       "harm": 757,
-       "benefit": 357,
-       "sample_delta_on_pool": 0.3590664272890485,
+       "pool": 1617,
+       "disagreement_rate": 0.029949436017113962,
+       "labels_used": 1507,
+       "new_labels": 1417,
+       "harm": 982,
+       "benefit": 525,
+       "sample_delta_on_pool": 0.3032514930325149,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -821,6 +861,8 @@
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 1,
    "labels_bought": 1924,
    "rungs": [
@@ -841,6 +883,7 @@
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -864,6 +907,7 @@
        "benefit": 90,
        "sample_delta_on_pool": 0.3181818181818182,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -887,6 +931,7 @@
        "benefit": 665,
        "sample_delta_on_pool": 0.3087318087318087,
        "exhausted": true,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -902,45 +947,48 @@
  "flights_5": {
   "plan": [
    {
-    "tau": 0.8872509179778285,
-    "validation_defer_rate": 0.7574962249227009,
-    "validation_delta": 0.0024807650823326366,
+    "tau": 0.8676125592058954,
+    "validation_defer_rate": 0.6924929891421586,
+    "validation_delta": 0.0024088588480621342,
     "margin": 0.25
    },
    {
-    "tau": 0.8428014343260816,
-    "validation_defer_rate": 0.5675019774214425,
-    "validation_delta": 0.004979506723232885,
+    "tau": 0.8336058417417864,
+    "validation_defer_rate": 0.5474940677356727,
+    "validation_delta": 0.004979506723232913,
     "margin": 0.5
    },
    {
-    "tau": 0.8021393095958496,
-    "validation_defer_rate": 0.4250017976558568,
-    "validation_delta": 0.007298482778456877,
+    "tau": 0.7927181223145149,
+    "validation_defer_rate": 0.4075106061695549,
+    "validation_delta": 0.007424318688430298,
     "margin": 0.75
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 1,
-   "labels_bought": 2161,
+   "labels_bought": 2200,
    "rungs": [
     {
      "rung": 0,
      "accepted": true,
-     "labels_total": 0,
+     "labels_total": 4,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.0,
+       "p_value": 0.02575830383312833,
        "units": 53991,
-       "pool": 396,
-       "disagreement_rate": 0.0073345557592932155,
-       "labels_used": 0,
-       "new_labels": 0,
-       "harm": 0,
-       "benefit": 0,
+       "pool": 571,
+       "disagreement_rate": 0.010575836713526328,
+       "labels_used": 4,
+       "new_labels": 4,
+       "harm": 2,
+       "benefit": 2,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -950,20 +998,21 @@
     {
      "rung": 1,
      "accepted": true,
-     "labels_total": 303,
+     "labels_total": 404,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.04008365358238388,
+       "p_value": 0.04807145347121588,
        "units": 53991,
-       "pool": 1209,
-       "disagreement_rate": 0.02239262099238762,
-       "labels_used": 303,
-       "new_labels": 303,
-       "harm": 196,
-       "benefit": 107,
-       "sample_delta_on_pool": 0.29372937293729373,
+       "pool": 1250,
+       "disagreement_rate": 0.023152006815950806,
+       "labels_used": 404,
+       "new_labels": 400,
+       "harm": 264,
+       "benefit": 140,
+       "sample_delta_on_pool": 0.3069306930693069,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -973,20 +1022,21 @@
     {
      "rung": 2,
      "accepted": false,
-     "labels_total": 2161,
+     "labels_total": 2200,
      "groups": {
       "all": {
        "accepted": false,
-       "p_value": 0.22283832650521673,
+       "p_value": 0.4493343035973028,
        "units": 53991,
-       "pool": 2161,
-       "disagreement_rate": 0.04002518938341575,
-       "labels_used": 2161,
-       "new_labels": 1858,
-       "harm": 1413,
-       "benefit": 748,
-       "sample_delta_on_pool": 0.3077279037482647,
+       "pool": 2200,
+       "disagreement_rate": 0.04074753199607342,
+       "labels_used": 2200,
+       "new_labels": 1796,
+       "harm": 1453,
+       "benefit": 747,
+       "sample_delta_on_pool": 0.3209090909090909,
        "exhausted": true,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1002,27 +1052,29 @@
  "diamonds_1": {
   "plan": [
    {
-    "tau": 0.853910272922732,
-    "validation_defer_rate": 0.1900259547645532,
-    "validation_delta": 0.002410085279940674,
+    "tau": 0.8454117262214739,
+    "validation_defer_rate": 0.18752317389692252,
+    "validation_delta": 0.0024100852799406776,
     "margin": 0.25
    },
    {
-    "tau": 0.7734554572314554,
-    "validation_defer_rate": 0.1599925843529848,
-    "validation_delta": 0.004912866147571374,
+    "tau": 0.7567370241436566,
+    "validation_defer_rate": 0.15498702261772335,
+    "validation_delta": 0.004263997033741196,
     "margin": 0.5
    },
    {
-    "tau": 0.71567921084379,
+    "tau": 0.713092135219557,
     "validation_defer_rate": 0.1400630329996292,
-    "validation_delta": 0.006952169076751943,
+    "validation_delta": 0.007322951427512051,
     "margin": 0.75
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
-   "labels_bought": 328,
+   "labels_bought": 187,
    "rungs": [
     {
      "rung": 0,
@@ -1033,14 +1085,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 112,
-       "disagreement_rate": 0.005190952910641453,
+       "pool": 114,
+       "disagreement_rate": 0.0052836484983314795,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1050,20 +1103,21 @@
     {
      "rung": 1,
      "accepted": true,
-     "labels_total": 2,
+     "labels_total": 3,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.0,
+       "p_value": 0.03810752785906134,
        "units": 21576,
-       "pool": 216,
-       "disagreement_rate": 0.010011123470522803,
-       "labels_used": 2,
-       "new_labels": 2,
+       "pool": 241,
+       "disagreement_rate": 0.011169818316648128,
+       "labels_used": 3,
+       "new_labels": 3,
        "harm": 1,
-       "benefit": 1,
-       "sample_delta_on_pool": 0.0,
+       "benefit": 2,
+       "sample_delta_on_pool": -0.3333333333333333,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1073,20 +1127,21 @@
     {
      "rung": 2,
      "accepted": true,
-     "labels_total": 328,
+     "labels_total": 187,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.0,
+       "p_value": 0.04104644190986585,
        "units": 21576,
-       "pool": 337,
-       "disagreement_rate": 0.015619206525769373,
-       "labels_used": 328,
-       "new_labels": 326,
-       "harm": 267,
-       "benefit": 61,
-       "sample_delta_on_pool": 0.6280487804878049,
+       "pool": 325,
+       "disagreement_rate": 0.015063032999629218,
+       "labels_used": 187,
+       "new_labels": 184,
+       "harm": 144,
+       "benefit": 43,
+       "sample_delta_on_pool": 0.5401069518716578,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1102,27 +1157,29 @@
  "diamonds_2": {
   "plan": [
    {
-    "tau": 0.8234108283815796,
-    "validation_defer_rate": 0.18502039302929185,
-    "validation_delta": 0.0019466073414905471,
+    "tau": 0.8446027791971833,
+    "validation_defer_rate": 0.19252873563218387,
+    "validation_delta": 0.0023173896922506487,
     "margin": 0.25
    },
    {
-    "tau": 0.7523821488953704,
-    "validation_defer_rate": 0.16249536522061547,
-    "validation_delta": 0.004820170559881348,
+    "tau": 0.7822871634103042,
+    "validation_defer_rate": 0.16991101223581762,
+    "validation_delta": 0.004912866147571377,
     "margin": 0.5
    },
    {
-    "tau": 0.7157749016775085,
-    "validation_defer_rate": 0.149981460882462,
-    "validation_delta": 0.007322951427512055,
+    "tau": 0.7422086843099789,
+    "validation_defer_rate": 0.15748980348535413,
+    "validation_delta": 0.006766777901371899,
     "margin": 0.75
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
-   "labels_bought": 3,
+   "labels_bought": 2,
    "rungs": [
     {
      "rung": 0,
@@ -1133,14 +1190,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 144,
-       "disagreement_rate": 0.006674082313681869,
+       "pool": 124,
+       "disagreement_rate": 0.005747126436781609,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1150,20 +1208,21 @@
     {
      "rung": 1,
      "accepted": true,
-     "labels_total": 2,
+     "labels_total": 0,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.009047816354745143,
+       "p_value": 0.0,
        "units": 21576,
-       "pool": 238,
-       "disagreement_rate": 0.011030774935113088,
-       "labels_used": 2,
-       "new_labels": 2,
+       "pool": 188,
+       "disagreement_rate": 0.008713385242862439,
+       "labels_used": 0,
+       "new_labels": 0,
        "harm": 0,
-       "benefit": 2,
-       "sample_delta_on_pool": -1.0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1173,20 +1232,21 @@
     {
      "rung": 2,
      "accepted": true,
-     "labels_total": 3,
+     "labels_total": 2,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.015631598234714602,
+       "p_value": 0.02761657269659047,
        "units": 21576,
-       "pool": 303,
-       "disagreement_rate": 0.014043381535038932,
-       "labels_used": 3,
-       "new_labels": 1,
+       "pool": 258,
+       "disagreement_rate": 0.011957730812013349,
+       "labels_used": 2,
+       "new_labels": 2,
        "harm": 0,
-       "benefit": 3,
+       "benefit": 2,
        "sample_delta_on_pool": -1.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1202,27 +1262,29 @@
  "diamonds_3": {
   "plan": [
    {
-    "tau": 0.8331806534603504,
-    "validation_defer_rate": 0.18251761216166107,
+    "tau": 0.8447759911777531,
+    "validation_defer_rate": 0.18502039302929185,
     "validation_delta": 0.0022246941045606233,
     "margin": 0.25
    },
    {
-    "tau": 0.7844218466160572,
+    "tau": 0.7876813175241125,
     "validation_defer_rate": 0.16499814608824614,
-    "validation_delta": 0.004727474972191323,
+    "validation_delta": 0.004912866147571377,
     "margin": 0.5
    },
    {
-    "tau": 0.7540260397618981,
-    "validation_defer_rate": 0.15257693733778277,
-    "validation_delta": 0.007044864664441972,
+    "tau": 0.7454885365150304,
+    "validation_defer_rate": 0.150074156470152,
+    "validation_delta": 0.00741564701520208,
     "margin": 0.75
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
-   "labels_bought": 31,
+   "labels_bought": 2,
    "rungs": [
     {
      "rung": 0,
@@ -1233,14 +1295,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 128,
-       "disagreement_rate": 0.005932517612161661,
+       "pool": 122,
+       "disagreement_rate": 0.005654430849091583,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1250,20 +1313,21 @@
     {
      "rung": 1,
      "accepted": true,
-     "labels_total": 1,
+     "labels_total": 0,
      "groups": {
       "all": {
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 216,
-       "disagreement_rate": 0.010011123470522803,
-       "labels_used": 1,
-       "new_labels": 1,
+       "pool": 191,
+       "disagreement_rate": 0.008852428624397479,
+       "labels_used": 0,
+       "new_labels": 0,
        "harm": 0,
-       "benefit": 1,
-       "sample_delta_on_pool": -1.0,
+       "benefit": 0,
+       "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1273,20 +1337,21 @@
     {
      "rung": 2,
      "accepted": true,
-     "labels_total": 31,
+     "labels_total": 2,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.0297456864348276,
+       "p_value": 0.031919541492813674,
        "units": 21576,
-       "pool": 270,
-       "disagreement_rate": 0.012513904338153505,
-       "labels_used": 31,
-       "new_labels": 30,
-       "harm": 22,
-       "benefit": 9,
-       "sample_delta_on_pool": 0.41935483870967744,
+       "pool": 262,
+       "disagreement_rate": 0.0121431219873934,
+       "labels_used": 2,
+       "new_labels": 2,
+       "harm": 0,
+       "benefit": 2,
+       "sample_delta_on_pool": -1.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1302,27 +1367,29 @@
  "diamonds_4": {
   "plan": [
    {
-    "tau": 0.8615736983029624,
+    "tau": 0.8631828345343037,
     "validation_defer_rate": 0.19503151649981465,
-    "validation_delta": 0.002410085279940674,
+    "validation_delta": 0.0023173896922506487,
     "margin": 0.25
    },
    {
-    "tau": 0.7781262552513257,
-    "validation_defer_rate": 0.1599925843529848,
-    "validation_delta": 0.004727474972191323,
+    "tau": 0.7679039674435986,
+    "validation_defer_rate": 0.15748980348535413,
+    "validation_delta": 0.004912866147571374,
     "margin": 0.5
    },
    {
-    "tau": 0.7371692001603921,
-    "validation_defer_rate": 0.14747868001483133,
-    "validation_delta": 0.006766777901371895,
+    "tau": 0.73648103685116,
+    "validation_defer_rate": 0.14757137560252132,
+    "validation_delta": 0.006952169076751946,
     "margin": 0.75
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
-   "labels_bought": 63,
+   "labels_bought": 49,
    "rungs": [
     {
      "rung": 0,
@@ -1333,14 +1400,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 80,
-       "disagreement_rate": 0.0037078235076010383,
+       "pool": 78,
+       "disagreement_rate": 0.003615127919911012,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1356,14 +1424,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 185,
-       "disagreement_rate": 0.008574341861327401,
+       "pool": 205,
+       "disagreement_rate": 0.00950129773822766,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1373,20 +1442,21 @@
     {
      "rung": 2,
      "accepted": true,
-     "labels_total": 63,
+     "labels_total": 49,
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.016934448155858827,
+       "p_value": 0.02629312949797722,
        "units": 21576,
-       "pool": 267,
-       "disagreement_rate": 0.012374860956618465,
-       "labels_used": 63,
-       "new_labels": 63,
-       "harm": 49,
-       "benefit": 14,
-       "sample_delta_on_pool": 0.5555555555555556,
+       "pool": 261,
+       "disagreement_rate": 0.012096774193548387,
+       "labels_used": 49,
+       "new_labels": 49,
+       "harm": 38,
+       "benefit": 11,
+       "sample_delta_on_pool": 0.5510204081632653,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1402,25 +1472,27 @@
  "diamonds_5": {
   "plan": [
    {
-    "tau": 0.8783320614782031,
-    "validation_defer_rate": 0.20253985910270667,
-    "validation_delta": 0.002410085279940674,
+    "tau": 0.8673277886069347,
+    "validation_defer_rate": 0.19753429736744532,
+    "validation_delta": 0.0022246941045606233,
     "margin": 0.25
    },
    {
-    "tau": 0.8161624117522664,
-    "validation_defer_rate": 0.1723210975157583,
-    "validation_delta": 0.0046347793845012975,
+    "tau": 0.8085773961714763,
+    "validation_defer_rate": 0.1700037078235076,
+    "validation_delta": 0.004912866147571374,
     "margin": 0.5
    },
    {
-    "tau": 0.7514102395236719,
+    "tau": 0.7543564640849634,
     "validation_defer_rate": 0.15257693733778277,
-    "validation_delta": 0.007322951427512051,
+    "validation_delta": 0.00667408231368187,
     "margin": 0.75
    }
   ],
   "audit": {
+   "status": "FINISHED",
+   "needed_units": [],
    "certified_rung": 2,
    "labels_bought": 23,
    "rungs": [
@@ -1433,14 +1505,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 74,
-       "disagreement_rate": 0.0034297367445309604,
+       "pool": 93,
+       "disagreement_rate": 0.004310344827586207,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1456,14 +1529,15 @@
        "accepted": true,
        "p_value": 0.0,
        "units": 21576,
-       "pool": 158,
-       "disagreement_rate": 0.00732295142751205,
+       "pool": 161,
+       "disagreement_rate": 0.007461994809047089,
        "labels_used": 0,
        "new_labels": 0,
        "harm": 0,
        "benefit": 0,
        "sample_delta_on_pool": 0.0,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"
@@ -1477,16 +1551,17 @@
      "groups": {
       "all": {
        "accepted": true,
-       "p_value": 0.01048157638146697,
+       "p_value": 0.03836140231237378,
        "units": 21576,
-       "pool": 242,
-       "disagreement_rate": 0.01121616611049314,
+       "pool": 238,
+       "disagreement_rate": 0.011030774935113088,
        "labels_used": 23,
        "new_labels": 23,
-       "harm": 17,
-       "benefit": 6,
-       "sample_delta_on_pool": 0.4782608695652174,
+       "harm": 18,
+       "benefit": 5,
+       "sample_delta_on_pool": 0.5652173913043478,
        "exhausted": false,
+       "needs": [],
        "epsilon": 0.01,
        "alpha": 0.05,
        "method": "sequential"

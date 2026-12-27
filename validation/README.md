@@ -23,3 +23,16 @@ In seeds 1, 3 and 5, at least one airport exceeded the limit under the overall r
 - Costs assign one unit to basic features and four extra units to the full Adult or flights model, ten extra for Diamonds. Savings exclude audit labels and the cost of generating full reference predictions for this replay. They are estimates under those prices.
 - [Overall](cascade_results.csv), [class](class_check.csv) and [airport](airport_check.csv) results include all runs. Airport rows repeat batch totals. Count those once per seed and mode. A rung of -1 means fallback. The calibration file uses repeated draws from a fixed pool at the null boundary.
 - Earlier result tables remain in the parent results folder. This rerun used a different software environment from those. Some fitted errors and label counts changed. All 15 overall rung selections and all 15 class pass/fail decisions matched. [Versions and input hashes](inputs.json).
+
+## Version 1.1.0: additional validation
+
+- [Validation-only comparison](drift_comparison.csv): all five validation-only choices exceeded the 1 pp contract on the later batch; all five batch-audited choices met it.
+- [Adult groups](adult_groups.csv): maximum race increase 2.13 pp (94 records); maximum race-sex intersection increase 3.33 pp (60 records). Race and intersection contracts each certified one of five runs. Mean illustrative deployment savings fell to 8.54% and 7.23%.
+- [On-demand audit](lazy_study.csv): all 15 rungs certified; mean feature savings after counting audit and final reference acquisitions were 26.19%, 39.25%, 5.67% on Adult, Diamonds and flights. Labels and total reference acquisitions are counted once. Blank CPU fields are intentional: timing was conducted only on flights.
+- [CPU timing](cpu_cost.csv): full prediction ~0.22 CPU s on the resident flight tables; live cascade and cold audit were slower. Lazy reference acquisition was also slower (~0.92 CPU s on average). These times exclude network access, training and human label work. Feature costs are illustrative, not prices.
+- [Null enumeration](null_stress.csv): all 45 size-eight ternary population compositions, all draw orders, three valid null thresholds and three alpha levels (405 rows); maximum false rejection 0.00357 at alpha 0.05.
+- Reproduce all studies with validate.py. Use the exact versions in inputs.json and requirements.txt for comparison. The study is retrospective and reused seeds are not independent populations.
+
+## Matched sequential transfer test
+
+[Five paired fits](sequential_transfer.csv) use 101 validation confidence quantiles ordered from high to low, before labels. The earlier and later audits use the same models, grid, stopping rule and error margin, with separate random orders. The test_excess column records the extra errors when transferring the earlier decision. matched_excess records the extra errors after direct certification. The 53,991 later records permit at most 539 additional errors. All five transferred rules exceeded that count, and all five direct decisions met it. This grid differs from the three-margin policy used for acquisition accounting. In that study, three out of five flight fits saved nothing after verification. Run python validate.py to reproduce both comparisons.

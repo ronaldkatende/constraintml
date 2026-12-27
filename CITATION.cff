@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "ConstraintML Frontier: certified feature acquisition cascades"
+message: "If you use this software, please cite it."
+type: software
+authors:
+  - family-names: Katende
+    given-names: Ronald
+repository-code: "https://github.com/ronaldkatende/constraintml"
+version: 1.1.0
+license: MIT

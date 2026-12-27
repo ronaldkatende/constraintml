@@ -1,10 +1,8 @@
-# ConstraintML Frontier 1.0.0
+# ConstraintML Frontier 1.1.0
 
 **Can a cheaper model replace the trusted one, and how few labels does it take to show it?**
 
-A cascade uses inexpensive features and buys the rest only when unsure. It is then
-certified on a locked batch by labelling only records where it disagrees with the
-full model, with finite-sample error control and no i.i.d. assumption.
+A cascade decides which records need additional features. Certify it on a locked batch using either saved full-model predictions or a callback that acquires them on demand. The audit controls the finite-batch error difference under randomized sampling.
 
 ## [Real-data validation](validation/README.md)
 
@@ -15,6 +13,10 @@ From the repository root, run the tests and real-data experiments with one comma
     python -m pip install -e ".[test,experiments]" && python validate.py
 
 Each run writes a separate rerun folder. To check the saved tables without refitting, run python validate.py --check. The main benchmark results follow below.
+
+## New in 1.1.0
+
+The on-demand reference audit counts all acquired full predictions, including both verification and final deferrals. The new validation-only comparison, race and race/sex checks, CPU timing and acquisition ledger are described in validation/README.md.
 
 ## Results (public data, 5 seeds, margin 1 percentage point, alpha 0.05)
 | Data | Overall-only: saving / worst minority-class change | Per-class protected: saving |

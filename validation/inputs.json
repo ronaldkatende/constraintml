@@ -14,5 +14,16 @@
     "flights.csv.zip": "b6b5560eeae070d89916f5d6b7019179c07d97cef3a61db0887ca9cf78a7ad5d",
     "adult.data": "df25a4e32ed6f1bd4b3910d21a7bd661a09061eced7cb45555a519d9667cc87b",
     "diamonds.csv": "9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4"
-  }
+  },
+  "machine": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "AMD EPYC 9V45 96-Core Processor",
+    "experiment_threads": 1
+  },
+  "tests_passed": 42,
+  "additional_experiments": [
+    "field_study",
+    "lazy_study",
+    "null_stress"
+  ]
 }

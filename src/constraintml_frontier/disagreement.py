@@ -9,6 +9,7 @@ Here it is combined with exact sampling without replacement from A, and with a
 ladder of cascades that shares one labelling order.
 """
 import numpy as np
+import pandas as pd
 from .certify import exact_binary_pvalue, FinitePoolBet
 from .finite import count_upper
 
@@ -55,6 +56,15 @@ def _difference(y, c, r) -> int:
     return int(c != y) - int(r != y)
 
 
+def _checked_order(order, n):
+    order = np.asarray(order)
+    if order.ndim != 1 or len(order) != n or not np.issubdtype(order.dtype, np.integer):
+        raise ValueError('order must be a permutation of all unit indices')
+    if n and (order.min() < 0 or order.max() >= n or not np.all(np.bincount(order, minlength=n) == 1)):
+        raise ValueError('order must be a permutation of all unit indices')
+    return order
+
+
 def audit_pair(candidate, reference, labels: LabelStore, order, *, epsilon=.01,
                alpha=.05, mask=None, max_labels=None, method='sequential', binary=None,
                request=200):
@@ -67,8 +77,17 @@ def audit_pair(candidate, reference, labels: LabelStore, order, *, epsilon=.01,
     candidate, reference = np.asarray(candidate), np.asarray(reference)
     if candidate.shape != reference.shape or candidate.ndim != 1:
         raise ValueError('aligned one-dimensional predictions required')
+    if pd.isna(candidate).any() or pd.isna(reference).any():
+        raise ValueError('missing predictions')
     if not 0 <= epsilon <= 1 or not 0 < alpha < 1:
         raise ValueError('invalid contract')
+    order = _checked_order(order, len(candidate))
+    if mask is not None:
+        mask = np.asarray(mask)
+        if mask.shape != candidate.shape or mask.dtype != bool:
+            raise ValueError('mask must be boolean and aligned with predictions')
+    if max_labels is not None and max_labels < 0 or request <= 0:
+        raise ValueError('invalid label budget or request')
     size = int(len(candidate) if mask is None else np.sum(mask))
     if size == 0:
         raise ValueError('empty stratum')
@@ -81,8 +100,8 @@ def audit_pair(candidate, reference, labels: LabelStore, order, *, epsilon=.01,
     harm = benefit = used = 0
     needs = []
     if method == 'exact':
-        if binary is False:
-            raise ValueError('exact method requires a binary task')
+        if binary is not True:
+            raise ValueError('exact method requires explicit binary=True and a binary task')
         for i in queue[:cap]:
             y = labels(i)
             if y is None:
@@ -168,6 +187,11 @@ def audit_class(candidate, reference, labels: LabelStore, order, cls, *, epsilon
     """
     candidate, reference = np.asarray(candidate), np.asarray(reference)
     N = len(candidate)
+    if candidate.shape != reference.shape or candidate.ndim != 1 or not N:
+        raise ValueError("aligned non-empty predictions required")
+    order = _checked_order(order, N)
+    if not 0 <= epsilon <= 1 or not 0 < alpha < 1 or not 0 < prevalence_share < 1 or prevalence_sample <= 0:
+        raise ValueError("invalid class audit contract")
     m = min(int(prevalence_sample), N)
     hits = 0
     for i in order[:m]:

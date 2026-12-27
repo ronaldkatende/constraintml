@@ -77,3 +77,19 @@ Nothing about units outside the locked batch. Nothing about subgroups not declar
 as strata or classes. Validation data choose the ladder but carry no guarantee.
 Labels are assumed correct. A lock protects against accidents, not against someone
 who redraws the seed until the audit passes.
+
+## On-demand reference acquisition
+
+For a threshold, freeze the set K of records on which the cheap prediction is
+kept, using the cheap confidence alone. The paired difference is zero outside K
+because the reference is used there. Theorem 2 applies on K with total threshold
+epsilon*N. Reveal a reference prediction only when a sampled unit requires it,
+and request a label only if cheap and reference predictions differ. A chunk of
+references may be prefetched without selecting later draws; the whole chunk is
+counted as acquired. Each rung and each fixed group uses the locked permutation
+restricted to its own fixed pool. The first true null argument from Theorem 3
+still applies. In the final cascade, acquire all deferred reference predictions
+that are not yet cached. Report the union of audit and deferral acquisitions.
+If reference predictions are stochastic, freeze the reference implementation
+and randomness before auditing. Correctness assumes each callback returns that
+same fixed prediction for a unit.
